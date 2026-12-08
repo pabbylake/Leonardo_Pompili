@@ -2,7 +2,7 @@ package unit4;
 
 public class UnitFour 
 {
-
+    //4.2
 	//Boolean Logic
 	//AND is &&
 	//OR is ||
@@ -50,7 +50,75 @@ public class UnitFour
 		System.out.println(b != c);
 		
 		
+		//4.3
+		/* DeMorgan's Laws
+		 * 
+		 * !(p && q) == !p || !q
+		 * !(p || q) == !p && !q
+		 * 
+		 * Factor Out a NOT
+		 * 1. !A && !B = !(A || B)
+		 * 2. A && !B = !(!A || B)
+		 * 3. !A || B = !(A && !B)
+		 * 4. A  || !B = !(A && B)
+		 * 
+		 * Distribute a NOT
+		 * 1. !(A || B) = !A && !B
+		 * 2. !(!A && !B) = A || B
+		 * 3. !(A  ||  B) = !A && !B
+		 * 4. !(A  || !B) = !A && B
+		 * 
+		 */
 		
+		
+		b = true;
+		c = true;
+		System.out.println("Factored ! with AND: " + !(b && c));
+		System.out.println("Distributed ! with OR: " + (!b || !c));
+
+		System.out.println();
+		
+		System.out.println("Factored ! with OR: " + !(b || c));
+		System.out.println("Distributed ! with OR: " + (!b && !c));
+		
+		
+		/*Exercises - Write the equivalent expression
+		 * 
+		 * !b && !c = !(b || c)
+		 * b && !c = !(!b || c)
+		 * b || !c = !(!b && c)
+		 * !b || !c = !(b && c)
+		 * !(!b && c) = b || !c
+		 * !(b || !c) = !b && c
+		 * !(!b || !c) b && c
+		 * 
+		 * 
+		 * !(x > y && w > x) = (x <= y || w <= x)
+		 * x <= z || y > m = !(x > z && y <= m)
+		 */
+	
+		/*
+		 * x >y
+		 * !(x > y) = x<= y
+		 * 
+		 * x < y
+		 * !(x < y) = x >= y
+		 * 
+		 * !((x > y) && (w < x)) = (x <= y || w >= x)
+		 * 
+		 */
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	}
 
 }
