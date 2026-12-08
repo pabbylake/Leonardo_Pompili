@@ -177,14 +177,15 @@ public class MortgageCalculator extends JFrame
 	   
 	   // set up calculateJButton - text:- "Calculate"  bounds 133, 296, 90, 23  
 	   calculateJButton = setUpButton(calculateJButton, "Calculate", 133, 296, 90, 23);
-	   
+	   calculateJButton.addActionListener(createCalculateActionListener());
 
 	  
 
 	   // set up clearJButton - text:- "Clear" bounds 237, 296, 75, 23 
-			   clearJButton = setUpButton(clearJButton,
-		                "Clear", 237, 296, 75, 23);
-	   
+			   clearJButton = setUpButton(clearJButton,"Clear", 237, 296, 75, 23);
+			   clearJButton.addActionListener(createClearActionListener());
+			   
+			   
 	   // set properties of application's window
 	   setUpWindow();
 	} 
