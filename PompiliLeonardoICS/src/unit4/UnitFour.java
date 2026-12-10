@@ -109,13 +109,50 @@ public class UnitFour
 		 */
 	
 	
+		/*
+		 * If Statement - Single Selection
+		 * 
+		 * condition is a Boolean expression
+		 * 		if(<condition>)
+		 * 		{
+		 * 		//code to execute
+		 * 		}
+		 * 
+		 * 
+		 */
 	
+		//Example 1
+		//Remember that x==10 and y==10
+		if(x == y)
+			System.out.println("x and y are equal");
+		
+		//Example 2
+		if(x != y)
+			System.out.println("x and y are not equal");
 	
+		//Example 3
+		if(x < y)
+			System.out.println("x is less than y");
 	
+
+		//Example 4
+		if (x == y && x < 20)
+		{
+			x += y; //x == 20
+			y *= x; //y = 200
+		}
+		
+		if (y > x)
+			System.out.println("y is greater than x"); //if there is only 1 statement, than you don't need { and }
+		
+		//Example 5
+		if (y > x || x > y)
+			System.out.println("x and y are not equal");
+		
 	
-	
-	
-	
+		//Example 6
+		if (!(y <= x && x <= y)) //y > x || x > y
+			System.out.println("x and y are not equal");
 	
 	
 	
