@@ -108,7 +108,7 @@ public class UnitFour
 		 * 
 		 */
 	
-	
+		//4.4
 		/*
 		 * If Statement - Single Selection
 		 * 
@@ -155,7 +155,104 @@ public class UnitFour
 			System.out.println("x and y are not equal");
 	
 	
+		//4.5
+		/*
+		 * If..Else Statement - Double Selection
+		 * 
+		 * if(<condition>)
+		 * {
+		 * 		//execute code here if condition is true
+		 * }
+		 * else
+		 * {
+		 * 		//execute code here if condition is false
+		 * }
+		 * 
+		 */
 	
+		//Example 1
+		x = 10;
+		y = 10;
+		if (x ==y)
+		{
+			System.out.println("x is equal to y");
+		}
+		else
+		{
+			System.out.println("x is not equal to y");
+		}
+		
+		//Example 2
+		if (x !=y)
+		{
+			System.out.println("x is not equal to y");
+		}
+		else
+		{
+			System.out.println("x is equal to y");
+
+		}
+		
+		//Example 3
+		if (x == y)
+		{
+			x += y; //x == 200
+			y *= x; //y == 200
+		}
+		else
+		{
+			System.out.println("x is not equal to y");
+		}
+		
+		//Example 4
+		if(x < y)
+		{
+			System.out.println("x is less than y");
+		}
+		else
+		{
+			System.out.println("x is greater or equal to y");
+		}
+		
+		//Example 5
+		if(!(x >= y))
+		{
+			System.out.println("x is less than y");
+		}
+		else
+		{
+			System.out.println("x is not equal to y");
+		}
+		
+		//Example 6 - what is printed after the double selection?
+		if(x < y && y <= 200)
+		{
+			y %= 10;
+			x--;
+		}
+		else
+		{
+			y -= x;
+			x *= y;
+		}
+		System.out.println("x = " + x + " y = "+ y); //x == 19 y ==0
+
+		//Example 7
+		if(x < y && y <= 200) //short circuit
+		{
+			y %= 10;
+			x--;
+		}
+		else
+		{
+			y -= x;
+			x *= y;
+		}
+		System.out.println("x = " + x + " y = "+ y);
+		
+		
+		
+		
 	}
 
 }
