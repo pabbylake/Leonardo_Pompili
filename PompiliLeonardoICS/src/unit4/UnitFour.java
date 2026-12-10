@@ -250,6 +250,129 @@ public class UnitFour
 		}
 		System.out.println("x = " + x + " y = "+ y);
 		
+		//4.6 Stacking versus Nesting
+		/*
+		 * 
+		 * Stacking
+		 * if(<condition>)
+		 * {
+		 * }
+		 *if(<condition>)
+		 *{
+		 *}
+		 *
+		 * Nesting - At Most Two Deep
+		 *if(<condition>)
+		 * {
+		 * 	 	if(<condition>)
+		 * 		{
+		 * 			if(<condition>)
+		 * 			{
+		 * 
+		 * 			}
+		 * 		}
+		 * 
+		 * 
+		 * }
+		 * 
+		 * Multiple Selection - Nested
+		 *if(<condition>)
+		 *{
+		 *}
+		 *else if(<condition>
+		 *{
+		 *}
+		 *else if(<condition>
+		 *{
+		 *}
+		 *else
+		 *{
+		 *}
+		 */
+		
+		int grade = 99;
+		
+		//Example 1 - Stacking
+		if (grade >= 97)
+			System.out.println("A+");
+		if (grade >= 93)
+			System.out.println("A");
+		if (grade >= 90)
+			System.out.println("A-");
+		if (grade >= 87)
+			System.out.println("B+");
+		if (grade >= 83)
+			System.out.println("B");
+		if (grade >= 80)
+			System.out.println("B-");
+		if (grade >= 77)
+			System.out.println("C+");
+		if (grade >= 73)
+			System.out.println("C");
+		if (grade >= 70)
+			System.out.println("C-");
+		if (grade >= 67)
+			System.out.println("D+");
+		if (grade >= 63)
+			System.out.println("D");
+		if (grade >= 60)
+			System.out.println("D-");
+		if (grade < 60)
+			System.out.println("F");
+
+		//Example 2 - Nesting - Only passing grades
+		if(grade >= 60)
+		{
+			if(grade >= 70)
+			{
+				if(grade >= 80)
+				{
+					if(grade >= 90)
+					{
+						System.out.println("Passed an A- or higher");
+					}
+					
+				System.out.println("Passed with B- or higher");
+
+				}
+			System.out.println("Passed an c- or higher");
+		
+				
+			}
+
+		System.out.println("Passed");
+
+		}
+		
+		
+		
+		//Example 3 - Nesting - Multiple Selection
+		if (grade >= 97)
+			System.out.println("A+");
+		else if (grade >= 93)
+			System.out.println("A");
+		else if (grade >= 90)
+			System.out.println("A-");
+		else if (grade >= 87)
+			System.out.println("B+");
+		else if (grade >= 83)
+			System.out.println("B");
+		else if (grade >= 80)
+			System.out.println("B-");
+		else if (grade >= 77)
+			System.out.println("C+");
+		else if (grade >= 73)
+			System.out.println("C");
+		else if (grade >= 70)
+			System.out.println("C-");
+		else if (grade >= 67)
+			System.out.println("D+");
+		else if (grade >= 63)
+			System.out.println("D");
+		else if (grade >= 60)
+			System.out.println("D-");
+		else
+			System.out.println("F");
 		
 		
 		
