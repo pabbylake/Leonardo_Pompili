@@ -91,6 +91,9 @@ public class WageCalculator extends JFrame
 		try
 		{
 			//logic
+			double hourlyWage = Double.parseDouble(hourlyWageJTextField.getText());
+			double hoursWorked = Double.parseDouble(hoursWorkedJTextField.getText());
+			
 		}
 		catch(Exception error)
 		{
