@@ -91,7 +91,15 @@ public class CurrencyConverter extends JFrame
 	{
 		
 			
-			//work here
+		//work here
+		try
+		{
+			//logic
+		}
+		catch(Exception error)
+		{
+			
+		}
 			
 		
 		

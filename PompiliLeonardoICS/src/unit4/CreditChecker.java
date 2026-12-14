@@ -93,6 +93,14 @@ public class CreditChecker extends JFrame
 	private void calculateJButtonActionPerformed(ActionEvent event)
 	{
 		//work here
+		try
+		{
+			//logic
+		}
+		catch(Exception error)
+		{
+			
+		}
 	}
 	
 	

@@ -93,6 +93,14 @@ public class Encryption extends JFrame
 		{
 			
 			//work here
+			try
+			{
+				//logic
+			}
+			catch(Exception error)
+			{
+				
+			}
 		}
 		
 		
