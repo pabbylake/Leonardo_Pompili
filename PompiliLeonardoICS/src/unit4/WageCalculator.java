@@ -94,6 +94,14 @@ public class WageCalculator extends JFrame
 			double hourlyWage = Double.parseDouble(hourlyWageJTextField.getText());
 			double hoursWorked = Double.parseDouble(hoursWorkedJTextField.getText());
 			
+			if(hourlyWage >= 15.92 && hourlyWage <= 1000 && hoursWorked >= 0.5 && hoursWorked <= 80)
+			{
+				//calculate weekly salary
+			}
+			else
+			{
+				//error
+			}
 		}
 		catch(Exception error)
 		{
