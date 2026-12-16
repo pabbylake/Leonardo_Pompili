@@ -95,6 +95,12 @@ public class CurrencyConverter extends JFrame
 		try
 		{
 			//logic
+			double dollars = Double.parseDouble(dollarsJTextField.getText());
+			String type = typeJTextField.getText();
+			
+			
+			
+			
 		}
 		catch(Exception error)
 		{
