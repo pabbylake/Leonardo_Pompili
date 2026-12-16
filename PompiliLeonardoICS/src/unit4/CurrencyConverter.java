@@ -96,9 +96,31 @@ public class CurrencyConverter extends JFrame
 		{
 			//logic
 			double dollars = Double.parseDouble(dollarsJTextField.getText());
-			String type = typeJTextField.getText();
+			String type = typeJTextField.getText().toLowerCase();
 			
-			
+			if(dollars >= 1 && dollars <= 100000)
+			{
+				if(type.equals("eur"))
+				{
+					double amount = dollars * .93;
+					convertedAmountJTextField.setText(this.dollars.format(amount));
+				}
+				else if(type.equals("cad"))
+				{
+					double amount = dollars * 1.44;
+					convertedAmountJTextField.setText(this.dollars.format(amount));
+				}
+				else if(type.equals("mxn"))
+				{
+					double amount = dollars * 19.90;
+					convertedAmountJTextField.setText(this.dollars.format(amount));
+				}
+				
+			}
+			else
+			{
+				//error
+			}
 			
 			
 		}
