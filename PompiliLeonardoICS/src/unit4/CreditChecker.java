@@ -96,6 +96,12 @@ public class CreditChecker extends JFrame
 		try
 		{
 			//logic
+			int accountNumber = Integer.parseInt(accountNumberJTextField.getText());
+			double startingBalance = Double.parseDouble(startingBalanceJTextField.getText());
+			
+			
+			
+			
 		}
 		catch(Exception error)
 		{
