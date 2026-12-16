@@ -96,6 +96,12 @@ public class Encryption extends JFrame
 			try
 			{
 				//logic
+				int fourDigitInteger = Integer.parseInt(fourDigitIntegerJTextField.getText());
+				
+				
+				
+				
+				
 			}
 			catch(Exception error)
 			{
