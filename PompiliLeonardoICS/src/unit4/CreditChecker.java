@@ -99,6 +99,8 @@ public class CreditChecker extends JFrame
 			int accountNumber = Integer.parseInt(accountNumberJTextField.getText());
 			double startingBalance = Double.parseDouble(startingBalanceJTextField.getText());
 			double totalCharges = Double.parseDouble(totalChargesJTextField.getText());
+			double totalCredits = Double.parseDouble(totalCreditsJTextField.getText());
+			double creditLimit = Double.parseDouble(creditLimitJTextField.getText());
 			
 			
 			
