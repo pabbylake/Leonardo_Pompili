@@ -94,7 +94,7 @@ public class CurrencyConverter extends JFrame
 		//work here
 		try
 		{
-			//logic
+			//logic - DO NOT HARD CODE
 			double dollars = Double.parseDouble(dollarsJTextField.getText());
 			String type = typeJTextField.getText().toLowerCase();
 			

@@ -29,6 +29,7 @@ public class WageCalculator extends JFrame
 	private final double MIN_HOURS = 0.5;
 	private final double MAX_HOURS = 80.0;
 	private final double MAX_WEEKLY_HOURS = 40.0;
+	private final double TIME_AND_A_HALF = 1.5;
 	
 	//constructor
 	public  WageCalculator()
@@ -107,7 +108,7 @@ public class WageCalculator extends JFrame
 				{
 					//overtime
 					double salary = hourlyWage * MAX_WEEKLY_HOURS + 
-							(hoursWorked - MAX_WEEKLY_HOURS) * 1.5 * hourlyWage;
+							(hoursWorked - MAX_WEEKLY_HOURS) * TIME_AND_A_HALF * hourlyWage;
 					
 					grossWagesJTextField.setText(dollars.format(salary));
 				}
