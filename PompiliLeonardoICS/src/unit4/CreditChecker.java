@@ -102,6 +102,8 @@ public class CreditChecker extends JFrame
 			double totalCredits = Double.parseDouble(totalCreditsJTextField.getText());
 			double creditLimit = Double.parseDouble(creditLimitJTextField.getText());
 			
+			//startingBalance + totalCharges - totalCredits <= creditLimit
+			//You must stay within the credit limit
 			
 			
 			
