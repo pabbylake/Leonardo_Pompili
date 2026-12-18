@@ -24,6 +24,10 @@ public class WageCalculator extends JFrame
 
 	DecimalFormat dollars = new DecimalFormat("$0.00");
 
+	private final double MIN_WAGE = 15.92; //final means that this variable is a constant
+	private final double MAX_WAGE = 1000.0;
+	private final double MIN_HOURS = 0.5;
+	private final double MAX_HOURS = 80.0;
 	
 	//constructor
 	public  WageCalculator()
@@ -94,7 +98,8 @@ public class WageCalculator extends JFrame
 			double hourlyWage = Double.parseDouble(hourlyWageJTextField.getText());
 			double hoursWorked = Double.parseDouble(hoursWorkedJTextField.getText());
 			
-			if(hourlyWage >= 15.92 && hourlyWage <= 1000 && hoursWorked >= 0.5 && hoursWorked <= 80)
+			//do not hard code
+			if(hourlyWage >= MIN_WAGE && hourlyWage <= MAX_WAGE && hoursWorked >= MIN_HOURS && hoursWorked <= MAX_HOURS)
 			{
 				//calculate weekly salary
 			}
