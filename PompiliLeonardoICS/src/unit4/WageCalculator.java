@@ -28,6 +28,7 @@ public class WageCalculator extends JFrame
 	private final double MAX_WAGE = 1000.0;
 	private final double MIN_HOURS = 0.5;
 	private final double MAX_HOURS = 80.0;
+	private final double MAX_WEEKLY_HOURS = 40.0;
 	
 	//constructor
 	public  WageCalculator()
@@ -102,15 +103,55 @@ public class WageCalculator extends JFrame
 			if(hourlyWage >= MIN_WAGE && hourlyWage <= MAX_WAGE && hoursWorked >= MIN_HOURS && hoursWorked <= MAX_HOURS)
 			{
 				//calculate weekly salary
+				if(hoursWorked > MAX_WEEKLY_HOURS)
+				{
+					//overtime
+					double salary = hourlyWage * MAX_WEEKLY_HOURS + 
+							(hoursWorked - MAX_WEEKLY_HOURS) * 1.5 * hourlyWage;
+					
+					grossWagesJTextField.setText(dollars.format(salary));
+				}
+				else
+				{
+					//regular pay
+					double salary = hourlyWage * hoursWorked;
+					
+					grossWagesJTextField.setText(dollars.format(salary));
+				}
 			}
 			else
 			{
 				//error
+				JOptionPane.showMessageDialog(null,"Your hourly wage must" + "be 15.92 and the max must be ", "ERROR", //one way 
+						JOptionPane.ERROR_MESSAGE);
+				
+				//other way
+				if(hourlyWage < MIN_WAGE)
+				{
+					JOptionPane.showMessageDialog(null,"Your wage is too low." , "ERROR",
+							JOptionPane.ERROR_MESSAGE);
+				}
+				else if (hourlyWage > MAX_WAGE)
+				{
+					JOptionPane.showMessageDialog(null,"Your wage is too high." , "ERROR",
+							JOptionPane.ERROR_MESSAGE);
+				}
+				else if(hoursWorked < MIN_HOURS)
+				{
+					JOptionPane.showMessageDialog(null,"Your hours worked too low" , "ERROR",
+							JOptionPane.ERROR_MESSAGE);
+				}
+				else if(hoursWorked > MAX_HOURS)
+				{
+					JOptionPane.showMessageDialog(null,"Your hours worked is too high" , "ERROR",
+							JOptionPane.ERROR_MESSAGE);
+				}
+				
 			}
 		}
 		catch(Exception error)
 		{
-			
+			//error
 		}
 	}
 	
